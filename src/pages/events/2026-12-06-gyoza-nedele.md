@@ -19,5 +19,6 @@ Variantou je i, že se ti nechce vařit, ale chceš přijít na čaj a být mezi
 #### praktické info:
 - od 11h do 17h, můžeš přijít kdykoliv, ale doporučuju aspoň na 2h
 - příspěvek na prostor, těsto a základní ingredience: 300 kč
+- během dne si budeš moci připravit čaj se slevou 75% z běžné ceny
 - přiháška: https://forms.gle/SuL54ZiEBKBQMHFz7
 
