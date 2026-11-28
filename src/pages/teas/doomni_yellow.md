@@ -3,8 +3,8 @@ layout: ../../layouts/TeaPostLayout.astro
 title: Doomni Yellow Assam Tea
 description: Zázvor, pomeranč, slad, lehká dřevitost, oříšky.
 source: Teagardenia
-coverImage: 
-galleryImages:
+coverImage: doomni_yellow.jpg
+galleryImages: 
   - 
 addedDate: 27.11.2026
 ---
