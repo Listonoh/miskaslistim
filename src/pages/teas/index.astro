@@ -15,6 +15,8 @@ const teasWithAvailability = teas.map((tea) => {
     availabilityClass: statusClassByLabel(availability),
   };
 });
+const availableTeas = teasWithAvailability.filter((tea) => tea.status !== 'dopito');
+const archivedTeas = teasWithAvailability.filter((tea) => tea.status === 'dopito');
 ---
 
 <BaseLayout title="Teas" description="Čaje z čajovny miska s listím.">
@@ -28,10 +30,11 @@ const teasWithAvailability = teas.map((tea) => {
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" aria-labelledby="available-teas-title">
     <div class="container">
+      <h2 class="tea-section-title" id="available-teas-title">Čaje v nabídce</h2>
       <div class="tea-cards-grid">
-        {teasWithAvailability.map((tea) => (
+        {availableTeas.map((tea) => (
           <a href={`${base}teas/${tea.slug}/`} class="tea-card-link">
             <article class="card tea-card">
               {tea.image ? (
@@ -56,6 +59,42 @@ const teasWithAvailability = teas.map((tea) => {
     </div>
   </section>
 
+  {archivedTeas.length > 0 && (
+    <section class="section tea-archive">
+      <div class="container">
+        <details class="archive-details">
+          <summary>
+            <span class="archive-details__title">Archiv dopitých čajů</span>
+            <span class="archive-details__count">{archivedTeas.length}</span>
+          </summary>
+          <div class="tea-cards-grid">
+            {archivedTeas.map((tea) => (
+              <a href={`${base}teas/${tea.slug}/`} class="tea-card-link">
+                <article class="card tea-card">
+                  {tea.image ? (
+                    <img src={tea.image} alt={tea.title} class="card__img tea-card__img" loading="lazy" />
+                  ) : (
+                    <div class="tea-card__img tea-card__img--fallback" aria-hidden="true"></div>
+                  )}
+                  <div class="card__body">
+                    <span class="card__tag">{tea.source}</span>
+                    {tea.availability && (
+                      <span class:list={['tea-card__availability', 'tea-hero__availability', tea.availabilityClass]}>
+                        {tea.availability}
+                      </span>
+                    )}
+                    <h2 class="card__title tea-card__title">{tea.title}</h2>
+                    <p class="card__text">{tea.description}</p>
+                  </div>
+                </article>
+              </a>
+            ))}
+          </div>
+        </details>
+      </div>
+    </section>
+  )}
+
   <Footer slot="footer" />
 </BaseLayout>
 
@@ -64,6 +103,11 @@ const teasWithAvailability = teas.map((tea) => {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 1.8rem;
+  }
+
+  .tea-section-title {
+    margin-bottom: 1.25rem;
+    font-size: 1.55rem;
   }
 
   .tea-card-link {
@@ -94,5 +138,41 @@ const teasWithAvailability = teas.map((tea) => {
     letter-spacing: .05em;
     padding: .2rem .6rem;
     vertical-align: middle;
+  }
+
+  .tea-archive {
+    padding-top: 0;
+  }
+
+  .archive-details {
+    border: 1px solid var(--clr-border-soft);
+    border-radius: var(--radius-md);
+    background: var(--clr-overlay-light-medium);
+    box-shadow: var(--shadow-soft);
+    padding: 1rem 1.2rem;
+  }
+
+  .archive-details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    cursor: pointer;
+    list-style-position: inside;
+  }
+
+  .archive-details__title {
+    font-family: var(--ff-display);
+    font-size: 1.35rem;
+    font-weight: 600;
+  }
+
+  .archive-details__count {
+    color: var(--clr-text-muted);
+    font-size: .85rem;
+  }
+
+  .archive-details[open] .tea-cards-grid {
+    margin-top: 1.5rem;
   }
 </style>

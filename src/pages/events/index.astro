@@ -133,27 +133,30 @@ const pastEvents = events.filter((event) => event.dateValue !== null && event.da
   {pastEvents.length > 0 && (
     <section class="section section--past-events" aria-labelledby="past-events-title">
       <div class="container">
-        <div class="past-events-header">
-          <h2 id="past-events-title">Minulé akce</h2>
-        </div>
-        <div class="event-cards-grid past-events-grid">
-          {pastEvents.map((event) => (
-            <a href={`${base}events/${event.slug}/`} class="event-card-link">
-              <article class="card event-card">
-                {event.image ? (
-                  <img src={event.image} alt={event.title} class="card__img event-card__img" loading="lazy" />
-                ) : (
-                  <div class="event-card__img event-card__img--fallback" aria-hidden="true"></div>
-                )}
-                <div class="card__body">
-                  <span class="card__tag">{event.tag}</span>
-                  <h2 class="card__title event-card__title">{event.title}</h2>
-                  <p class="card__text">{event.description}</p>
-                </div>
-              </article>
-            </a>
-          ))}
-        </div>
+        <details class="past-events-archive">
+          <summary>
+            <span id="past-events-title">Archiv minulých akcí</span>
+            <span class="past-events-archive__count">{pastEvents.length}</span>
+          </summary>
+          <div class="event-cards-grid past-events-grid">
+            {pastEvents.map((event) => (
+              <a href={`${base}events/${event.slug}/`} class="event-card-link">
+                <article class="card event-card">
+                  {event.image ? (
+                    <img src={event.image} alt={event.title} class="card__img event-card__img" loading="lazy" />
+                  ) : (
+                    <div class="event-card__img event-card__img--fallback" aria-hidden="true"></div>
+                  )}
+                  <div class="card__body">
+                    <span class="card__tag">{event.tag}</span>
+                    <h2 class="card__title event-card__title">{event.title}</h2>
+                    <p class="card__text">{event.description}</p>
+                  </div>
+                </article>
+              </a>
+            ))}
+          </div>
+        </details>
       </div>
     </section>
   )}
@@ -211,17 +214,36 @@ const pastEvents = events.filter((event) => event.dateValue !== null && event.da
     padding-bottom: 3rem;
   }
 
-  .past-events-header {
-    margin-bottom: 1.25rem;
+  .past-events-archive {
+    border: 1px solid var(--clr-border-soft);
+    border-radius: var(--radius-md);
+    background: var(--clr-overlay-light-medium);
+    box-shadow: var(--shadow-soft);
+    padding: 1rem 1.2rem;
   }
 
-  .past-events-header h2 {
+  .past-events-archive summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    cursor: pointer;
+    list-style-position: inside;
+    font-family: var(--ff-display);
     font-size: 1.55rem;
-    margin-bottom: .25rem;
+    font-weight: 600;
+  }
+
+  .past-events-archive__count {
+    color: var(--clr-text-muted);
+    font-family: var(--ff-body);
+    font-size: .85rem;
+    font-weight: 400;
   }
 
   .past-events-grid {
     gap: 1.25rem;
+    margin-top: 1.5rem;
   }
 
   @media (max-width: 640px) {
