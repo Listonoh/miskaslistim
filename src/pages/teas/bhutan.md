@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/TeaPostLayout.astro
 title: Bhutan Ja Aum
-description:
+description: dřevitá slaná čokoláda, nejvíc krémový čaj
 source: Klasek
 coverImage: teas/bhutan/bhutan-0.jpg
 
@@ -11,4 +11,8 @@ galleryImages:
   - teas/bhutan/bhutan-03.jpg
 addedDate: 2.5.2026
 ---
-na popisu se usilovně pracuje :) 
+### Aroma & chuť
+
+  - dřevo v sauně
+  - slaný karamel
+  - kakaové boby

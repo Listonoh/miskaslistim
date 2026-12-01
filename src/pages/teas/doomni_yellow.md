@@ -17,7 +17,7 @@ addedDate: 27.11.2026
 Čajová zahrada Doomni obvykle produkuje černé čaje, pro oblast Assamu tak typické. Další čaj od [**Tea Gardenia**](https://www.teagardenia.com/index.php?route=common/home) v naší nabídce a rozhodně ne poslední.
 
 
-### Aroma
+### Aroma & chuť
 
 - zázvor
 - pomeranč

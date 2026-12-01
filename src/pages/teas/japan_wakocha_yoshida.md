@@ -16,7 +16,7 @@ V Japonsku má čaj dlouhou tradici v začátcích spojenou s Buddhismem, ae v t
 V [**Yoshida Tea Garden**](https://yoshida-chaen.com/en/about) kombinují tradici s hledáním unikátních chutí. Tahle konkrétní Wakocha je z kultivaru Yabukita, ale jinak v jejich zahradách najdete i kultivar Izumi, který není až tak běžný, ale na oolongy v japonském podání velmi zajímavý. (Nejspíš bude v příští objednávce).
 
 
-### Aroma
+### Aroma & chuť
 
 - dřevo
 - ostružina

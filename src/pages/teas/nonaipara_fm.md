@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/TeaPostLayout.astro
 title: Nonaipara Forest Mist Black Tea — Ancient Wild Reserve
-description: 
+description:  bylinková zahrádka pod rozkvetlým pomerančovníkem 
 source: Teagardiena
 coverImage: teas/nonaipara_fm/Nonaipara0-1000x1000w.jpg
 galleryImages:
@@ -19,12 +19,11 @@ Lehce oxidovaný čaj vhodný na více nálevů, probouzí zvědavost a činorod
 
 
 
-### Aroma
+### Aroma & chuť
 
-- Sladkost
-- Květiny
-- Jarní les v mlze
-
+- bylinková zahrádka
+- citrusy - pomerančovník
+- vzpomínka na jaro
 
 
                                                   

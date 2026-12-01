@@ -1,10 +1,13 @@
 ---
 layout: ../../layouts/TeaPostLayout.astro
 title: Gaba oolong
-description: 
+description: zázvorové máslové sušenky, šeřík
 source: Klasek
 coverImage: teas/gaba/gaba.jpg
 galleryImages:
 addedDate: 4.6.2026
 ---
-na popisu se usilovně pracuje :) 
+### Aroma & chuť
+
+- zázvorové máslové sušenky
+- šeřík
