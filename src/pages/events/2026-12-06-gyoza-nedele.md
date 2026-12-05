@@ -1,8 +1,8 @@
 ---
 layout: ../../layouts/ContentPostLayout.astro
 title: neděle & gyoza
-description: čaj venku k létu patří
-subtitle: letní pohoda s čajem v parku 
+description: co za jídlo se hodí k čaji?
+subtitle: zimní pohoda v čajovně 
 metaLabel: Datum
 date: 2026-12-06
 tag: 6. 12. 2026
