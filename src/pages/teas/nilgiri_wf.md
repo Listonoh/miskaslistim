@@ -1,6 +1,6 @@
 ---
 layout: ../../layouts/TeaPostLayout.astro
-title: Nilgiri Winter Frost Highland White Tea 2026 ( Private Reserve )
+title: Nilgiri Winter Frost Highland White Tea 2026
 description: broskvové rozkvetlé sady za západu slunce, jemné tóny vanilky s pepřem
 source: Teagardenia
 coverImage: teas/nilgiri/Billimalai_White1-900x900w.jpg

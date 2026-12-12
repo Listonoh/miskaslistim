@@ -26,7 +26,7 @@ Míša
 
 * počet míst: 6
 
-* přiháška: https://forms.gle/THQmcfhSf6SV6BUX9
+* rezervuj si místo: https://forms.gle/THQmcfhSf6SV6BUX9
 
 * vstupné: 150 Kč
 

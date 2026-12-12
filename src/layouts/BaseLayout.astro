@@ -59,7 +59,6 @@ const structuredData = {
     },
   ],
 };
-const showBanner = false; 
 ---
 
 <!doctype html>
@@ -89,11 +88,9 @@ const showBanner = false;
   
 
   <body>
-    {showBanner ? (
-      <div class="site-banner">
-        UPOZORNĚNÍ: ČAJOVNA BUDE V SOBOTU 29. 8. ZAVŘENA.
-      </div>
-    ) : null}
+    <div class="site-banner">
+      VÁNOČNÍ OTVÍRACÍ DOBA: 24.12. OTEVŘENO 11:00-18:00, 25.12. ZAVŘENO, 26.12. OTEVŘENO 16:00-22:00
+    </div>
     <slot name="header" />
     <main>
       <slot />

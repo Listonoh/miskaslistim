@@ -15,7 +15,7 @@ Tvořím to, co mi samotné v okolí chybělo. **Příležitost** k potkání li
 
 Místo, kde je možné dát se jen tak do řeči. Bez očekávání čehokoliv. S respektem vůči rozdílnosti.
 
-Potkávání **nových lidí** je v součastnosti podle mě docela výzva. Zvlášť když hledáte jiné prostředí než třeba u piva. Už delší dobu mi leží v hlavě nápad, jak to změnit.
+Potkávání **nových lidí** je v současnosti podle mě docela výzva. Zvlášť když hledáte jiné prostředí než třeba u piva. Už delší dobu mi leží v hlavě nápad, jak to změnit.
 
 V čajovně vyhrazujeme **1 stůl každou středu**, kam si může kdokoliv přisednout. Jdete do toho?
 
