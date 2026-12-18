@@ -73,7 +73,7 @@
   },
   {
     "slug": "kalapani_wf",
-    "status": "skladem",
+    "status": "dopito",
     "amountGrams": 1000,
     "thresholdGrams": 250,
     "updatedAt": "2026-05-31",
