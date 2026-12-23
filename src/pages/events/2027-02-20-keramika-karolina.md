@@ -5,13 +5,13 @@ description: pít čaj z vlastní misky? to chceš!
 subtitle: společné modelování, klidná atmosféra a šálek dobrého čaje
 metaLabel: Datum
 date: 2027-02-20
-tag: 20. 2. 2027 
+tag: 20. 2. 2027
 coverImage: keramika-karolina.jpg
 ---
 
 ### Workshop modelování keramické misky 
 
-#### Ve středu 20. února od 14:00
+#### V sobotu 20. února od 14:00
 
 Taky tě láká keramika? Dotýkat se hlíny, modelovat a mít pak v ruce misku na listí? 
 Přijď si spočinout, zpomalit a užít si chvíli jen pro sebe. 🤍
