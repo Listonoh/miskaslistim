@@ -1,7 +1,7 @@
 [
   {
     "slug": "bhutan",
-    "status": "skladem",
+    "status": "skoro dopité",
     "amountGrams": 1000,
     "thresholdGrams": 250,
     "updatedAt": "2026-05-21",
@@ -100,7 +100,7 @@
   },
   {
     "slug": "kukicha_k",
-    "status": "skladem",
+    "status": "skoro dopité",
     "amountGrams": 1000,
     "thresholdGrams": 150,
     "updatedAt": "2026-06-25",
@@ -122,7 +122,7 @@
     "amountGrams": 1000,
     "thresholdGrams": 150,
     "updatedAt": "2026-11-27",
-    "price": 3,
+    "price": 1,
     "discountPercent": 0
   }
 ]
